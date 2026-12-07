@@ -1,12 +1,12 @@
 {
-    "version": "2.10.0",
+    "version": "3.0.0",
     "description": "High-performance, AI-native CLI tool for tabular data processing",
     "homepage": "https://github.com/KoalaFacts/HeroParser",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KoalaFacts/HeroParser/releases/download/v2.10.0/heroparser-v2.10.0-win-x64.zip",
-            "hash": "42c46cbd324a9ae8e41f399ea46abc95ff6fc29d0f22d4112486261ff5a5fc4a"
+            "url": "https://github.com/KoalaFacts/HeroParser/releases/download/v3.0.0/heroparser-v3.0.0-win-x64.zip",
+            "hash": "0e9b8e37a21c81315367d4f148e34dd4ae124f462bfe86c7cc945eef11dadc7b"
         }
     },
     "bin": "heroparser.exe",
